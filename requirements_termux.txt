@@ -1,0 +1,13 @@
+# Termux Python Requirements
+# Note: ta-lib needs to be compiled from source - see setup_termux.sh
+
+requests
+pandas
+numpy
+pytz
+yfinance
+pandas_ta
+nsepy
+nsepython
+nselib
+tabulate

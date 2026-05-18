@@ -1,0 +1,10 @@
+requests
+nsepy
+pandas
+pytz
+yfinance
+pandas_ta
+numpy
+nsepython
+nselib
+ta-lib
